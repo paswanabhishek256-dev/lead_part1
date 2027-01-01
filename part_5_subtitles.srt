@@ -1,0 +1,198 @@
+1
+00:00:00,000 --> 00:00:03,556
+Once independent researchers followed
+Patterson’s lead, the reports
+
+2
+00:00:03,556 --> 00:00:06,667
+were staggering: First, childhood IQ and
+education.
+
+3
+00:00:06,667 --> 00:00:08,444
+In 1979, paediatrician Dr.
+
+4
+00:00:08,444 --> 00:00:12,889
+Herbert Needleman published a landmark
+study in the New England
+
+5
+00:00:12,889 --> 00:00:16,889
+Journal of Medicine measuring lead in
+children’s baby teeth.
+
+6
+00:00:16,889 --> 00:00:21,778
+Children with higher lead had
+significantly lower IQ scores, shorter
+attention
+
+7
+00:00:21,778 --> 00:00:26,667
+spans, and were far more likely to drop
+out of school.
+
+8
+00:00:26,667 --> 00:00:31,111
+Over time, the US CDC slashed its
+'acceptable' blood lead
+
+9
+00:00:31,111 --> 00:00:35,556
+level from 60 micrograms per decilitre
+down to 3.5—and scientists
+
+10
+00:00:35,556 --> 00:00:39,556
+today agree there is no safe level of
+lead.
+
+11
+00:00:39,556 --> 00:00:43,111
+Next, an 800 million point loss in IQ.
+
+12
+00:00:43,111 --> 00:00:48,000
+A 2022 study in the Proceedings of the
+National Academy of
+
+13
+00:00:48,000 --> 00:00:52,889
+Sciences estimated that more than half of
+the US population—about 170
+
+14
+00:00:52,889 --> 00:00:57,778
+million people—were exposed to harmful
+lead levels in childhood, causing an
+
+15
+00:00:57,778 --> 00:01:01,333
+aggregate loss of over 800 million IQ
+points.
+
+16
+00:01:01,333 --> 00:01:04,889
+Then there is the lead and crime
+hypothesis.
+
+17
+00:01:04,889 --> 00:01:09,333
+Researcher Rick Nevin mapped preschool
+blood lead levels against violent
+
+18
+00:01:09,333 --> 00:01:13,333
+crime rates in the US, UK, Canada, and
+Australia.
+
+19
+00:01:13,333 --> 00:01:17,778
+Shifted forward by 20 years—the exact time
+it takes a
+
+20
+00:01:17,778 --> 00:01:22,222
+toddler to reach peak offending age—the
+two curves matched closely.
+
+21
+00:01:22,222 --> 00:01:27,111
+Researchers still debate how much of the
+crime wave lead explains.
+
+22
+00:01:27,111 --> 00:01:32,444
+A 1996 Journal of the American Medical
+Association study by Needleman found
+
+23
+00:01:32,444 --> 00:01:37,778
+arrested teenagers were four times more
+likely to have elevated bone lead.
+
+24
+00:01:37,778 --> 00:01:40,444
+And finally, the silent death toll.
+
+25
+00:01:40,444 --> 00:01:44,000
+Lead also hardens arteries and triggers
+cardiovascular disease.
+
+26
+00:01:44,000 --> 00:01:48,889
+A 2018 study in The Lancet Public Health
+linked lead exposure
+
+27
+00:01:48,889 --> 00:01:53,778
+to roughly 250,000 heart disease deaths
+every year in the US
+
+28
+00:01:53,778 --> 00:01:58,667
+alone—which scales to tens of millions
+globally over the last century.
+
+29
+00:01:58,667 --> 00:02:02,222
+In 1965, Patterson published his challenge
+to the
+
+30
+00:02:02,222 --> 00:02:05,333
+idea that modern lead levels were natural.
+
+31
+00:02:05,333 --> 00:02:07,111
+The backlash was fierce.
+
+32
+00:02:07,111 --> 00:02:11,111
+Research contracts disappeared, and his
+critics questioned whether a
+
+33
+00:02:11,111 --> 00:02:14,667
+geochemist had any business talking about
+public health.
+
+34
+00:02:14,667 --> 00:02:18,222
+In 1966, he took his case to a
+
+35
+00:02:18,222 --> 00:02:21,333
+US Senate hearing, directly opposing
+Kehoe's view.
+
+36
+00:02:21,333 --> 00:02:23,111
+Slowly, the tide turned.
+
+37
+00:02:23,111 --> 00:02:27,556
+The Clean Air Act of 1970 gave regulators
+new power.
+
+38
+00:02:27,556 --> 00:02:31,111
+Then came an unlikely ally: the catalytic
+converter.
+
+39
+00:02:31,111 --> 00:02:35,111
+This device cleans exhaust fumes, but lead
+ruins it.
+
+40
+00:02:35,111 --> 00:02:38,667
+From 1975, new American cars needed
+unleaded petrol.
+
+41
+00:02:38,667 --> 00:02:43,556
+As leaded fuel disappeared, the lead in
+Americans' blood fell dramatically.
